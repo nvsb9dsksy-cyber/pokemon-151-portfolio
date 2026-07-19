@@ -1,0 +1,16 @@
+{
+  "name": "Pok\u00e9mon 151 Portfolio",
+  "short_name": "Pok\u00e9 Portfolio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080c18",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_instructions": "Add exact mappings here only when automatic matching is wrong. Key format: Card Name|Full Card Number",
+  "_example": {
+    "tcgplayerProductId": 123456,
+    "tcgplayerGroupId": 789,
+    "priceType": "Holofoil"
+  }
+}
